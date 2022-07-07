@@ -14,7 +14,12 @@ July 7th, 2022: Creating Our Database using AWS RDS.
 
 
 ## Tylers' Daily Standup
-
+- Successes
+Set up database
+- Challenges
+Not really any challenges
+- Plan to do
+Work on a feature
 
 
 
