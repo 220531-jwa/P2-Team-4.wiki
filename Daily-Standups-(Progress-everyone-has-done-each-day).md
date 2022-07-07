@@ -1,5 +1,5 @@
 ## Stephens' Daily Standup
-
+July 7th, 2022 : We need to create DBeaver Schema / I will work on the login screen
 
 
 
