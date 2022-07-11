@@ -22,6 +22,13 @@ July 7th, 2022: Creating Our Database using AWS RDS.
 #### Plan to do
 - Work on a feature
 
+### Friday - 7/8
+#### Successes
+
+#### Challenges
+
+#### Plan to do
+
 ### Monday - 7/11
 #### Successes
 - Got the backend done for creating a flight
