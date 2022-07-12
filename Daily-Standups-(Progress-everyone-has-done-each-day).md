@@ -45,10 +45,11 @@ July 7th, 2022: Creating Our Database using AWS RDS.
 
 ### Tuesday - 7/12
 #### Successes
-
+- Got the create flight feature fully functional
 #### Challenges
-
+- Cucumber tests not working
 #### Plan to do
+- Submit pull request and pick up another user story
 
 ### Wednesday - 7/13
 #### Successes
