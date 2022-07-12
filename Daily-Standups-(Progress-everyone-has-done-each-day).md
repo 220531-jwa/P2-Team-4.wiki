@@ -50,21 +50,21 @@ July 7th, 2022: Creating Our Database using AWS RDS.
 
 #### Plan to do
 
-### Wednesday - 7/12
+### Wednesday - 7/13
 #### Successes
 
 #### Challenges
 
 #### Plan to do
 
-### Thursday - 7/12
+### Thursday - 7/14
 #### Successes
 
 #### Challenges
 
 #### Plan to do
 
-### Friday - 7/12
+### Friday - 7/15
 #### Successes
 
 #### Challenges
