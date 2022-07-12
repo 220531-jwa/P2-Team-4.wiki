@@ -1,6 +1,12 @@
 ## Stephens' Daily Standup
 July 7th, 2022 : We need to create DBeaver Schema / I will work on the login screen
 
+July 12th, 2022
+Successes : Worked on the test case document implemented what I have to work on in that document.
+
+Failures : Not being able to work on the update flight description feature.
+
+What I will do today : Complete the update flight description feature
 
 
 
