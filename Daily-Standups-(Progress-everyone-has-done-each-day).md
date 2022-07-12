@@ -37,4 +37,31 @@ July 7th, 2022: Creating Our Database using AWS RDS.
 #### Plan to do
 - Getting frontend working
 
+### Tuesday - 7/12
+#### Successes
+
+#### Challenges
+
+#### Plan to do
+
+### Wednesday - 7/12
+#### Successes
+
+#### Challenges
+
+#### Plan to do
+
+### Thursday - 7/12
+#### Successes
+
+#### Challenges
+
+#### Plan to do
+
+### Friday - 7/12
+#### Successes
+
+#### Challenges
+
+#### Plan to do
 ## Andys' Daily Standup
