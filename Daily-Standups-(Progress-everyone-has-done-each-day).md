@@ -8,6 +8,13 @@ Failures : Not being able to work on the update flight description feature.
 
 What I will do today : Complete the update flight description feature
 
+July 13th, 2022
+Successes : Finished the update flight location description feature
+
+Failures : Not starting on my new issue. Will be working on completing another feature today
+
+What I will do today : Starting the new feature
+
 
 
 
