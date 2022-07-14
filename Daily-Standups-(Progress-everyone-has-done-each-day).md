@@ -15,6 +15,13 @@ Failures : Not starting on my new issue. Will be working on completing another f
 
 What I will do today : Starting the new feature
 
+July 14th, 2022
+Successes : Started new feature
+
+Failures : Not being able to solve a bug
+
+What I will do today : Solving the bug
+
 
 
 
